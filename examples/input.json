@@ -1,0 +1,20 @@
+{
+  "required": 50,
+  "volumes": [
+    {
+      "name": "cold",
+      "available": false,
+      "free": 100
+    },
+    {
+      "name": "full",
+      "available": true,
+      "free": 49
+    },
+    {
+      "name": "warm",
+      "available": true,
+      "free": 80
+    }
+  ]
+}

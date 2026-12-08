@@ -1,0 +1,17 @@
+{
+  "volume": "warm",
+  "trace": [
+    [
+      "cold",
+      "disabled"
+    ],
+    [
+      "full",
+      "insufficient-space"
+    ],
+    [
+      "warm",
+      "selected"
+    ]
+  ]
+}
